@@ -18,7 +18,6 @@ Docs: [docs/SETUP.md](docs/SETUP.md) (install, known issues) and
 - `scripts/start_blocks_windows.sh`, `scripts/airsim_host.sh`: start/reach Windows Blocks from WSL
 - `config/one_drone_settings.json`: AirSim settings (one drone)
 - `worldinfo/blocks-empty/`: world info with no map objects, plus drone/pad meshes
-- `vendor/Scenic`: Scenic from PR #488 (AirSim support); `.conda/`: Python env
 - `requirements-airsim.txt`: install order for a fresh env
 
 ## Run
