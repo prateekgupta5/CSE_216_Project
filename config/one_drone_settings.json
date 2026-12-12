@@ -1,0 +1,52 @@
+{
+  "SettingsVersion": 1.2,
+  "SimMode": "Multirotor",
+  "ClockSpeed": 1,
+  "Vehicles": {
+    "Drone0": {
+      "VehicleType": "SimpleFlight",
+      "AutoCreate": true,
+      "Sensors": {
+        "frontDistance": {
+          "SensorType": 5,
+          "Enabled": true,
+          "DrawDebugPoints": false
+        },
+        "rightDistance": {
+          "SensorType": 5,
+          "Enabled": true,
+          "DrawDebugPoints": false,
+          "Yaw": 90,
+          "Pitch": 0,
+          "Roll": 0
+        },
+        "leftDistance": {
+          "SensorType": 5,
+          "Enabled": true,
+          "DrawDebugPoints": false,
+          "Yaw": -90,
+          "Pitch": 0,
+          "Roll": 0
+        },
+        "rearDistance": {
+          "SensorType": 5,
+          "Enabled": true,
+          "DrawDebugPoints": false,
+          "Yaw": 180,
+          "Pitch": 0,
+          "Roll": 0
+        }
+      }
+    }
+  },
+  "CameraDefaults": {
+    "CaptureSettings": [
+      {
+        "ImageType": 0,
+        "Width": 1280,
+        "Height": 720,
+        "FOV_Degrees": 100
+      }
+    ]
+  }
+}

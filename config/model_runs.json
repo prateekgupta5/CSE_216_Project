@@ -1,0 +1,19 @@
+{
+  "models": ["gemma4:e4b", "gemma4:e2b", "llava-llama3:8b", "ministral-3:3b"],
+  "batch_size": 1075,
+  "flags": {
+    "flaw": "random",
+    "trick": "random",
+    "seed": 932,
+    "report-level": "nav",
+    "max-seconds": 120,
+    "no-camera": false,
+    "no-airsim": false,
+    "decisions-only": false
+  },
+  "ai_config": {
+    "host": "http://localhost:11434",
+    "options": {"temperature": 0},
+    "timeout_s": 300
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model": "gemma4:e2b",
+  "host": "http://localhost:11434",
+  "options": {"temperature": 0},
+  "timeout_s": 300
+}

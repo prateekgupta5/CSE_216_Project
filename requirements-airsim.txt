@@ -1,0 +1,10 @@
+# AirSim setup, see docs/AIRSIM_SETUP.md. Install in this order:
+#   pip install -e "vendor/Scenic[test]"            (Scenic from PR #488, commit bea964e)
+#   pip install -r requirements-airsim.txt          (installs everything below except airsim)
+#   pip install --no-build-isolation airsim==1.8.1
+#   pip install --no-deps --force-reinstall opencv-python==4.10.0.84 opencv-contrib-python==4.10.0.84
+verifai==2.2.0
+msgpack-rpc-python==0.4.1
+promise
+numpy==1.26.4
+opencv-contrib-python==4.10.0.84
